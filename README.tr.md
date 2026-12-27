@@ -4,6 +4,22 @@
 
 Windows 11'i daha sakin, daha hızlı kullanılır ve daha anlaşılır yapan bir panel ve kurulum betikleri. Panel, [PixelPerch](https://github.com/Rover1218/PixelPerch) (MIT) projesinin çatallanmış hâlidir: ekranın üstünde bir ada ve isteğe bağlı olarak görev çubuğunun yerine geçen bir dock.
 
+## Ekran görüntüleri
+
+<table>
+<tr><td align="center"><img src="docs/ring.png" width="260" alt="Ctrl + sürükle: halka"><br>Ctrl + sürükle: halka</td><td align="center"><img src="docs/ring-more.png" width="260" alt="Fare tekerleği: ikinci halka"><br>Fare tekerleği: ikinci halka</td><td align="center"><img src="docs/ring-pdf.png" width="260" alt="PDF işlemleri"><br>PDF işlemleri</td></tr>
+</table>
+
+<p align="center"><img src="docs/drop.png" width="500" alt="Adaya dosya bırakma: rafta tut, dönüştür ya da kimin kilitlediğine bak"><br>Adaya dosya bırakma: rafta tut, dönüştür ya da kimin kilitlediğine bak</p>
+
+<table>
+<tr><td align="center"><img src="docs/media.png" width="400" alt="Ada: medya"><br>Ada: medya</td><td align="center"><img src="docs/gauges.png" width="400" alt="Göstergeler"><br>Göstergeler</td></tr>
+<tr><td align="center"><img src="docs/health.png" width="400" alt="Sağlık"><br>Sağlık</td><td align="center"><img src="docs/tools.png" width="400" alt="Ekran görüntüsü ve dönüştürme"><br>Ekran görüntüsü ve dönüştürme</td></tr>
+<tr><td align="center"><img src="docs/calendar.png" width="400" alt="Takvim"><br>Takvim</td><td align="center"><img src="docs/processes.png" width="400" alt="İşlemler"><br>İşlemler</td></tr>
+</table>
+
+<p align="center"><img src="docs/dock.png" width="600" alt="Dock"><br>Dock</p>
+
 ## NeoWindows'un PixelPerch'e ekledikleri
 
 - **Göstergeler** sekmesi: işlemci, RAM, seçilebilir ekran kartı, sıcaklık, disk, ağ

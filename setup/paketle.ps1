@@ -6,7 +6,7 @@ $dist = Join-Path $Kok 'dist'; $ara = Join-Path $dist 'NeoWindows'
 if (Test-Path $ara) { Remove-Item -LiteralPath $ara -Recurse -Force }
 New-Item -ItemType Directory -Force $ara | Out-Null
 Copy-Item $exe2 $ara
-foreach ($f in 'kur.bat','bakim.bat','kaldir.bat','araclar','README.md','README.tr.md','AGENTS.md','CLAUDE.md','LICENSE','setup') { Copy-Item (Join-Path $Kok $f) $ara -Recurse }
+foreach ($f in 'kur.bat','bakim.bat','kaldir.bat','araclar','README.md','README.tr.md','AGENTS.md','CLAUDE.md','LICENSE','setup','docs') { Copy-Item (Join-Path $Kok $f) $ara -Recurse }
 $zip = Join-Path $dist 'NeoWindows-win-x64.zip'
 Compress-Archive -Path "$ara\*" -DestinationPath $zip -Force
 Write-Host $zip

@@ -4,6 +4,22 @@
 
 A panel and a set of setup scripts that make Windows 11 quieter, quicker to use and easier to read. The panel is a fork of [PixelPerch](https://github.com/Rover1218/PixelPerch) (MIT): an island at the top of the screen and an optional dock that replaces the taskbar.
 
+## Screenshots
+
+<table>
+<tr><td align="center"><img src="docs/ring.png" width="260" alt="Ctrl + drag: ring"><br>Ctrl + drag: ring</td><td align="center"><img src="docs/ring-more.png" width="260" alt="Mouse wheel: second ring"><br>Mouse wheel: second ring</td><td align="center"><img src="docs/ring-pdf.png" width="260" alt="PDF actions"><br>PDF actions</td></tr>
+</table>
+
+<p align="center"><img src="docs/drop.png" width="500" alt="Drop a file on the island: shelf, convert, or see who is locking it"><br>Drop a file on the island: shelf, convert, or see who is locking it</p>
+
+<table>
+<tr><td align="center"><img src="docs/media.png" width="400" alt="Island: media"><br>Island: media</td><td align="center"><img src="docs/gauges.png" width="400" alt="Gauges"><br>Gauges</td></tr>
+<tr><td align="center"><img src="docs/health.png" width="400" alt="Health"><br>Health</td><td align="center"><img src="docs/tools.png" width="400" alt="Screenshot and convert"><br>Screenshot and convert</td></tr>
+<tr><td align="center"><img src="docs/calendar.png" width="400" alt="Calendar"><br>Calendar</td><td align="center"><img src="docs/processes.png" width="400" alt="Processes"><br>Processes</td></tr>
+</table>
+
+<p align="center"><img src="docs/dock.png" width="600" alt="Dock"><br>Dock</p>
+
 ## What NeoWindows adds to PixelPerch
 
 - **Gauges** tab: CPU, RAM, GPU (selectable), temperature, disk, network
