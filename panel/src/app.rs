@@ -1057,7 +1057,14 @@ impl App {
     fn rest_size(&self) -> SizeClass {
         let island = &self.cfg.current.island;
         let wide_music = island.music_title || (self.cfg.current.music.lyrics && self.cfg.current.music.closed_lyrics);
-        rest_size(self.presence, self.is_live(), island.idle, island.music_line, wide_music)
+        let presence = if self.stays_for_music() { Presence::Normal } else { self.presence };
+        rest_size(presence, self.is_live(), island.idle, island.music_line, wide_music)
+    }
+
+    /// Music is playing and the setting keeps the capsule over the window
+    /// that would turn it into the thin line. Never over an exclusive game.
+    fn stays_for_music(&self) -> bool {
+        self.cfg.current.island.music_stays && self.presence == Presence::Slim && self.is_live() && !crate::monitors::game_holds_screen()
     }
 
     /// Whether music started or ended while closed, for another size, or to
@@ -1105,7 +1112,7 @@ impl App {
         let moved = self.window_rect != frame;
         if moved {
             self.move_window(frame)?;
-        } else if comes_to_front(size, crate::monitors::game_holds_screen()) || self.presence == Presence::FullscreenClock {
+        } else if comes_to_front(size, crate::monitors::game_holds_screen()) || self.presence == Presence::FullscreenClock || self.stays_for_music() {
             self.come_to_front();
         }
         let offset = Vector2 { x: (target.left - frame.left) as f32, y: (target.top - frame.top) as f32 };

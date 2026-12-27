@@ -848,3 +848,5 @@ It is too long for that size	Bu boyut için fazla uzun
 It can't be made any smaller	Daha fazla küçültülemiyor
 It is already smaller than that	Zaten bundan küçük
 Windows needs the HEIF and HEVC extensions for HEIC	HEIC için Windows'ta HEIF ve HEVC uzantıları gerekli
+Keep the song over full screen	Tam ekranda şarkıyı göster
+While music plays, the island does not shrink to the thin line	Müzik çalarken ada ince çizgiye dönüşmez

@@ -180,6 +180,9 @@ pub struct IslandCfg {
     pub hide_in_fullscreen: bool,
     /// Keeps the clock pill visible even when a fullscreen app is open.
     pub fullscreen_clock: bool,
+    /// While music plays, the capsule stays over full-screen and maximised
+    /// windows instead of shrinking to the thin line.
+    pub music_stays: bool,
     pub dodge: Dodge,
     pub idle: Idle,
     pub clock_date: ClockDate,
@@ -231,6 +234,7 @@ impl Default for IslandCfg {
             hover_delay_ms: 250,
             hide_in_fullscreen: true,
             fullscreen_clock: false,
+            music_stays: false,
             dodge: Dodge::Slim,
             idle: Idle::Clock,
             clock_date: ClockDate::Day,

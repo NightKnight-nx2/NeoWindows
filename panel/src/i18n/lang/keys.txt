@@ -815,3 +815,5 @@ under 1 min
 {}d
 {}h
 {}m
+Keep the song over full screen
+While music plays, the island does not shrink to the thin line
