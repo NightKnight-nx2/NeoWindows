@@ -1,0 +1,6 @@
+/panel/target/
+/dist/
+/pixelperch.exe
+data/
+*.log
+*.pfx
