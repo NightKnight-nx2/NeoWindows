@@ -63,6 +63,7 @@ Her adım önce sorar. Enter'a basmak **hayır** demektir. Yapılan değişiklik
 | Dock, tema | Seçim senin. Duvar kâğıdına dokunulmaz |
 | Açılışta başlatma | Normal yetkili bir zamanlanmış görev |
 | Everything | Yoksa kurulur; sonra sessiz başlayacak, sistem tepsisinde simgesi olmayacak ve güncelleme sormayacak şekilde ayarlanır |
+| Panelin tepsi simgesi | İstersen gizlenir; Ayarlar ve Çıkış için adaya sağ tıklanır |
 | Açılış programları | Tek tek sorulur; Görev Yöneticisi'ndeki gibi kapatılır, silinmez |
 | Windows bildirim bantları | Kapatılır; bildirimler adadan gelir |
 | Başlat'taki Bing, Windows Search | Her biri ayrı ayrı kapatılabilir |

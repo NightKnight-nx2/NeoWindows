@@ -63,6 +63,7 @@ Every step asks first. Enter means **no**. What changes is recorded so it can be
 | Dock, theme | Your choice. Your wallpaper is never touched |
 | Start at sign-in | A scheduled task with normal rights |
 | Everything | Installed if missing, then set to start quietly with no tray icon and no update prompt |
+| Panel tray icon | Can be hidden; right-click the island for Settings and Quit |
 | Startup programs | Goes through them one by one; they are switched off like in Task Manager, not deleted |
 | Windows banners | Off, so notifications come from the island |
 | Bing in Start, Windows Search | Each can be turned off |

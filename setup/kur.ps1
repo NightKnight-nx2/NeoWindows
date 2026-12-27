@@ -46,6 +46,15 @@ if (-not (Test-Path $Ayar)) {
     [IO.File]::WriteAllText($Ayar, ($s -join "`r`n") + "`r`n", (New-Object Text.UTF8Encoding($false)))
 }
 
+# PixelPerch tepsi simgesi / tray icon
+$m = [IO.File]::ReadAllText($Ayar)
+if ($m -notmatch '(?m)^show_tray_icon\s*=\s*false' -and (Sor 'Panelin tepsi simgesi gizlensin mi? (menu: adaya sag tik)' 'Hide the panel tray icon? (menu: right-click the island)')) {
+    if ($m -match '(?m)^show_tray_icon\s*=') { $m = $m -replace '(?m)^show_tray_icon\s*=[^\r\n]*', 'show_tray_icon = false' }
+    elseif ($m -match '(?m)^\[general\]') { $m = $m -replace '(?m)^\[general\][^\r\n]*', "`$0`r`nshow_tray_icon = false" }
+    else { $m = $m.TrimEnd() + "`r`n`r`n[general]`r`nshow_tray_icon = false`r`n" }
+    [IO.File]::WriteAllText($Ayar, $m, (New-Object Text.UTF8Encoding($false)))
+}
+
 # 3) Acilista panel
 if (Sor 'Panel her oturum acilisinda baslasin mi?' 'Start the panel at every sign-in?') {
     $kim = [Security.Principal.WindowsIdentity]::GetCurrent().Name
