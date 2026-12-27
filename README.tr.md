@@ -109,4 +109,4 @@ setup/    kurulum, bakım, kaldırma, derleme ve paketleme betikleri
 
 ## Teşekkür ve lisans
 
-MIT, bkz. [LICENSE](LICENSE). Panel, Rover1218'in [PixelPerch](https://github.com/Rover1218/PixelPerch) projesi üzerine kuruludur. Dosya araması için voidtools'un [Everything](https://www.voidtools.com) programı kullanılır; ayrıca kurulur.
+MIT, bkz. [LICENSE](LICENSE). Panel, Rover1218'in [PixelPerch](https://github.com/Rover1218/PixelPerch) projesi üzerine kuruludur. Ctrl ile sürükleyince açılan halka, KnifeLemon'ın [Filee](https://github.com/KnifeLemon/Filee) programındaki radyal menüden esinlenmiştir; bu panel için baştan yazılmıştır. Dosya araması için voidtools'un [Everything](https://www.voidtools.com) programı kullanılır; ayrıca kurulur.

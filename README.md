@@ -109,4 +109,4 @@ setup/    setup, upkeep, removal, build and packaging scripts
 
 ## Credits and licence
 
-MIT, see [LICENSE](LICENSE). The panel is built on [PixelPerch](https://github.com/Rover1218/PixelPerch) by Rover1218. File search uses [Everything](https://www.voidtools.com) by voidtools, installed separately.
+MIT, see [LICENSE](LICENSE). The panel is built on [PixelPerch](https://github.com/Rover1218/PixelPerch) by Rover1218. The Ctrl-drag ring is inspired by the radial menu of [Filee](https://github.com/KnifeLemon/Filee) by KnifeLemon; it was written anew for this panel. File search uses [Everything](https://www.voidtools.com) by voidtools, installed separately.
